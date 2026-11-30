@@ -15,6 +15,9 @@ alias gcam='git commit -a -m'
 alias gd='git diff'
 alias gs='git status'
 
+# keep pi separate from claude/opencode: skip AGENTS.md / CLAUDE.md discovery and MCP servers
+alias pi='pi --no-context-files --no-mcp'
+
 alias ni='npm i'
 alias nr='npm run'
 
